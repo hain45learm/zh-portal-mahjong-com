@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://hain45learm.github.io/zh-portal-mahjong-com/sitemap.xml
